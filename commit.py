@@ -5,6 +5,8 @@ from pathlib import Path
 import os
 import subprocess
 
+import utils.transport
+import utils.session
 # Initialize the Git repository
 repo_path = "."  # Adjust if your repository path differs
 repo = git.Repo(repo_path)
