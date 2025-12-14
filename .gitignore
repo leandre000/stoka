@@ -23,7 +23,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files
-.env*
 
 # vercel
 .vercel
@@ -32,3 +31,4 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 node_modules
+config.bat
